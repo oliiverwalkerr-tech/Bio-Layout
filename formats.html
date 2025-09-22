@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Formats - Bio Layout</title>
+    <meta name="description" content="Learn about different file formats for well-plate templates: CSV, XLSX, SVG, and PDF. Includes usage guidance and compatibility information.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="index.html" class="logo">Bio Layout</a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="templates.html" class="nav-link">Templates</a></li>
+                    <li><a href="formats.html" class="nav-link active" aria-current="page">Formats</a></li>
+                    <li><a href="lab-notes.html" class="nav-link">Lab Notes</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="page-header">
+                <h1>File Formats & Usage Guide</h1>
+                <p class="page-subtitle">Understanding the differences between CSV, XLSX, SVG, and PDF template formats</p>
+            </div>
+
+            <!-- Format Comparison -->
+            <section class="formats-section">
+                <div class="formats-grid">
+                    <!-- CSV Format -->
+                    <div class="format-card">
+                        <div class="format-header">
+                            <h2>CSV Format</h2>
+                            <span class="format-badge">Text-based</span>
+                        </div>
+                        <div class="format-content">
+                            <h3>Best For:</h3>
+                            <ul>
+                                <li>Data import/export</li>
+                                <li>Programming and automation</li>
+                                <li>Database integration</li>
+                                <li>Version control systems</li>
+                            </ul>
+                            
+                            <h3>Advantages:</h3>
+                            <ul>
+                                <li>Universal compatibility</li>
+                                <li>Small file size</li>
+                                <li>Human-readable</li>
+                                <li>Easy to edit with any text editor</li>
+                            </ul>
+                            
+                            <h3>Sample Structure:</h3>
+                            <div class="code-example">
+                                <pre><code>,1,2,3,4,5,6,7,8,9,10,11,12
+A,,,,,,,,,,,
+B,,,,,,,,,,,
+C,,,,,,,,,,,
+D,,,,,,,,,,,
+E,,,,,,,,,,,
+F,,,,,,,,,,,
+G,,,,,,,,,,,
+H,,,,,,,,,,,</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- XLSX Format -->
+                    <div class="format-card">
+                        <div class="format-header">
+                            <h2>XLSX Format</h2>
+                            <span class="format-badge">Spreadsheet</span>
+                        </div>
+                        <div class="format-content">
+                            <h3>Best For:</h3>
+                            <ul>
+                                <li>Excel-based workflows</li>
+                                <li>Complex formatting needs</li>
+                                <li>Data analysis and calculations</li>
+                                <li>Professional reporting</li>
+                            </ul>
+                            
+                            <h3>Advantages:</h3>
+                            <ul>
+                                <li>Rich formatting options</li>
+                                <li>Native Excel compatibility</li>
+                                <li>Supports formulas and calculations</li>
+                                <li>Multiple sheets possible</li>
+                            </ul>
+                            
+                            <h3>Example Features:</h3>
+                            <div class="excel-preview">
+                                <table class="sample-table">
+                                    <tr>
+                                        <th></th>
+                                        <th>1</th>
+                                        <th>2</th>
+                                        <th>3</th>
+                                        <th>4</th>
+                                    </tr>
+                                    <tr>
+                                        <th>A</th>
+                                        <td class="sample-cell">Sample 1</td>
+                                        <td class="blank-cell">Blank</td>
+                                        <td class="control-cell">Ctrl+</td>
+                                        <td class="sample-cell">Sample 2</td>
+                                    </tr>
+                                    <tr>
+                                        <th>B</th>
+                                        <td class="sample-cell">Sample 3</td>
+                                        <td class="blank-cell">Blank</td>
+                                        <td class="control-cell">Ctrl-</td>
+                                        <td class="sample-cell">Sample 4</td>
+                                    </tr>
+                                </table>
+                                <p class="format-note">Color coding and formatting preserved</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SVG Format -->
+                    <div class="format-card">
+                        <div class="format-header">
+                            <h2>SVG Format</h2>
+                            <span class="format-badge">Vector</span>
+                        </div>
+                        <div class="format-content">
+                            <h3>Best For:</h3>
+                            <ul>
+                                <li>Presentations and publications</li>
+                                <li>High-quality printing</li>
+                                <li>Web display</li>
+                                <li>Scalable graphics</li>
+                            </ul>
+                            
+                            <h3>Advantages:</h3>
+                            <ul>
+                                <li>Infinite scalability</li>
+                                <li>Small file size</li>
+                                <li>Editable in vector software</li>
+                                <li>Web-compatible</li>
+                            </ul>
+                            
+                            <div class="svg-example">
+                                <svg width="200" height="120" viewBox="0 0 200 120">
+                                    <rect x="10" y="10" width="20" height="20" fill="#0f6b66" stroke="#073b3a" stroke-width="1"/>
+                                    <rect x="35" y="10" width="20" height="20" fill="#6fb7b1" stroke="#073b3a" stroke-width="1"/>
+                                    <rect x="60" y="10" width="20" height="20" fill="#fcfeff" stroke="#073b3a" stroke-width="1"/>
+                                    <rect x="10" y="35" width="20" height="20" fill="#fcfeff" stroke="#073b3a" stroke-width="1"/>
+                                    <rect x="35" y="35" width="20" height="20" fill="#fcfeff" stroke="#073b3a" stroke-width="1"/>
+                                    <rect x="60" y="35" width="20" height="20" fill="#fcfeff" stroke="#073b3a" stroke-width="1"/>
+                                    <text x="15" y="25" font-size="10" fill="white">A1</text>
+                                    <text x="40" y="25" font-size="10" fill="white">A2</text>
+                                    <text x="65" y="25" font-size="10" fill="#073b3a">A3</text>
+                                    <text x="15" y="50" font-size="10" fill="#073b3a">B1</text>
+                                    <text x="40" y="50" font-size="10" fill="#073b3a">B2</text>
+                                    <text x="65" y="50" font-size="10" fill="#073b3a">B3</text>
+                                </svg>
+                                <p class="format-note">Scalable vector graphics with precise positioning</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PDF Format -->
+                    <div class="format-card">
+                        <div class="format-header">
+                            <h2>PDF Format</h2>
+                            <span class="format-badge">Print-ready</span>
+                        </div>
+                        <div class="format-content">
+                            <h3>Best For:</h3>
+                            <ul>
+                                <li>Laboratory printouts</li>
+                                <li>Protocol documentation</li>
+                                <li>Archival storage</li>
+                                <li>Sharing with external parties</li>
+                            </ul>
+                            
+                            <h3>Advantages:</h3>
+                            <ul>
+                                <li>Consistent appearance across devices</li>
+                                <li>Print-optimized layout</li>
+                                <li>Secure and tamper-evident</li>
+                                <li>Self-contained document</li>
+                            </ul>
+                            
+                            <div class="pdf-features">
+                                <h4>Print Features:</h4>
+                                <ul>
+                                    <li>Correct scale (1:1 ratio)</li>
+                                    <li>Laboratory-grade paper compatibility</li>
+                                    <li>Clear well identification</li>
+                                    <li>Margin guides for cutting</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Usage Instructions -->
+            <section class="usage-section">
+                <h2>Usage Instructions</h2>
+                
+                <div class="usage-cards">
+                    <div class="usage-card">
+                        <h3>Importing CSV into Excel</h3>
+                        <div class="steps">
+                            <ol>
+                                <li>Open Microsoft Excel</li>
+                                <li>Go to <strong>Data → From Text/CSV</strong></li>
+                                <li>Select your CSV file</li>
+                                <li>Choose <strong>Comma</strong> as delimiter</li>
+                                <li>Click <strong>Load</strong></li>
+                            </ol>
+                        </div>
+                        <div class="code-snippet">
+                            <button class="copy-btn" onclick="copyToClipboard('csv-code')">Copy</button>
+                            <pre id="csv-code"><code># PowerShell command to convert CSV to Excel
+Import-Csv "plate-template.csv" | Export-Excel "plate-template.xlsx"</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="usage-card">
+                        <h3>Opening SVG in Vector Editors</h3>
+                        <div class="steps">
+                            <h4>Adobe Illustrator:</h4>
+                            <ol>
+                                <li>File → Open</li>
+                                <li>Select SVG file</li>
+                                <li>Import settings: Keep defaults</li>
+                            </ol>
+                            
+                            <h4>Inkscape (Free):</h4>
+                            <ol>
+                                <li>File → Open</li>
+                                <li>Select SVG file</li>
+                                <li>Edit as needed</li>
+                            </ol>
+                        </div>
+                        <div class="code-snippet">
+                            <button class="copy-btn" onclick="copyToClipboard('svg-code')">Copy</button>
+                            <pre id="svg-code"><code>&lt;!-- SVG can be embedded directly in HTML --&gt;
+&lt;svg width="100" height="100"&gt;
+  &lt;rect x="0" y="0" width="20" height="20" fill="#0f6b66"/&gt;
+&lt;/svg&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="usage-card">
+                        <h3>Printing PDF at Correct Scale</h3>
+                        <div class="steps">
+                            <ol>
+                                <li>Open PDF in Adobe Reader or browser</li>
+                                <li>Go to <strong>File → Print</strong></li>
+                                <li>Select <strong>Actual Size</strong> (not "Fit to Page")</li>
+                                <li>Use <strong>Portrait</strong> orientation</li>
+                                <li>Check "Print as Image" if needed</li>
+                            </ol>
+                        </div>
+                        <div class="print-tips">
+                            <h4>Print Tips:</h4>
+                            <ul>
+                                <li>Use 300 DPI or higher</li>
+                                <li>White or light-colored paper recommended</li>
+                                <li>Laser printer preferred for precision</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sample Download -->
+            <section class="sample-section">
+                <div class="sample-card">
+                    <h2>Sample Files</h2>
+                    <p>Download sample templates to see the structure of each format:</p>
+                    <div class="sample-downloads">
+                        <a href="downloads/sample-template.xlsx" download class="btn btn-secondary">Sample XLSX</a>
+                        <a href="downloads/96-well.csv" download class="btn btn-secondary">Sample CSV</a>
+                        <a href="downloads/96-well.svg" download class="btn btn-secondary">Sample SVG</a>
+                        <a href="downloads/96-well.pdf" download class="btn btn-secondary">Sample PDF</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Accessibility Checklist -->
+            <section class="accessibility-section">
+                <div class="checklist-card">
+                    <h2>Accessibility & Reproducibility Checklist</h2>
+                    <div class="checklist">
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check1">
+                            <label for="check1">Use consistent well naming conventions (A1, A2, B1, B2...)</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check2">
+                            <label for="check2">Include clear headers for rows and columns</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check3">
+                            <label for="check3">Document blank wells and controls clearly</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check4">
+                            <label for="check4">Maintain template version control</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check5">
+                            <label for="check5">Save in multiple formats for backup</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check6">
+                            <label for="check6">Use high contrast for visual accessibility</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check7">
+                            <label for="check7">Include metadata and creation date</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="check8">
+                            <label for="check8">Test template compatibility with your lab software</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bio Layout</h3>
+                    <p>Professional well-plate mapping templates for laboratory research.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: <a href="mailto:contact@biolayout.com">contact@biolayout.com</a></p>
+                </div>
+                <div class="footer-section">
+                    <p>&copy; 2024 Bio Layout. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+        
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Bio Layout",
+            "email": "contact@biolayout.com",
+            "url": "https://biolayout.com",
+            "description": "Professional well-plate mapping templates for laboratory research"
+        }
+        </script>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

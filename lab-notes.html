@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Notes & Best Practices - Bio Layout</title>
+    <meta name="description" content="Best practices for laboratory documentation, well-plate labeling, controls, and reproducible research methods.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="index.html" class="logo">Bio Layout</a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="templates.html" class="nav-link">Templates</a></li>
+                    <li><a href="formats.html" class="nav-link">Formats</a></li>
+                    <li><a href="lab-notes.html" class="nav-link active" aria-current="page">Lab Notes</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="page-header">
+                <h1>Lab Notes & Best Practices</h1>
+                <p class="page-subtitle">Guidelines for laboratory documentation, well-plate organization, and reproducible research</p>
+            </div>
+
+            <!-- Best Practices Overview -->
+            <section class="practices-overview">
+                <div class="practices-grid">
+                    <div class="practice-card">
+                        <h3>Labeling Conventions</h3>
+                        <p>Establish consistent naming systems for wells, samples, and controls to prevent confusion and ensure traceability.</p>
+                        <ul>
+                            <li>Use alphanumeric coordinates (A1, B2, etc.)</li>
+                            <li>Maintain consistent abbreviations</li>
+                            <li>Include batch/lot information</li>
+                        </ul>
+                    </div>
+
+                    <div class="practice-card">
+                        <h3>Control Placement</h3>
+                        <p>Strategic positioning of positive and negative controls ensures reliable data validation and error detection.</p>
+                        <ul>
+                            <li>Distribute controls evenly</li>
+                            <li>Use multiple replicates</li>
+                            <li>Avoid edge effects</li>
+                        </ul>
+                    </div>
+
+                    <div class="practice-card">
+                        <h3>Documentation Standards</h3>
+                        <p>Comprehensive record-keeping supports reproducibility and regulatory compliance in research.</p>
+                        <ul>
+                            <li>Date and time stamps</li>
+                            <li>Operator identification</li>
+                            <li>Protocol version tracking</li>
+                        </ul>
+                    </div>
+
+                    <div class="practice-card">
+                        <h3>Version Control</h3>
+                        <p>Track changes to templates and protocols to maintain consistency across experiments and research teams.</p>
+                        <ul>
+                            <li>Sequential version numbering</li>
+                            <li>Change log maintenance</li>
+                            <li>Archive previous versions</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lab Note Examples -->
+            <section class="examples-section">
+                <h2>Lab Note Templates</h2>
+                
+                <div class="example-cards">
+                    <!-- ELISA Example -->
+                    <div class="example-card">
+                        <div class="example-header" onclick="toggleExample('elisa-example')">
+                            <h3>ELISA Experiment Template</h3>
+                            <span class="expand-icon">+</span>
+                        </div>
+                        <div class="example-content" id="elisa-example">
+                            <div class="example-actions">
+                                <button class="btn btn-small" onclick="copyExample('elisa-content')">Copy Text</button>
+                                <a href="downloads/lab-note-elisa.txt" download class="btn btn-small">Download</a>
+                            </div>
+                            <pre class="example-text" id="elisa-content">ELISA EXPERIMENT LOG
+=====================
+
+Date: [YYYY-MM-DD]
+Operator: [Name]
+Project: [Project Name]
+Protocol Version: [v1.0]
+
+PLATE LAYOUT (96-well):
+- Samples: A1-A8, B1-B8, C1-C8
+- Standards: D1-D8 (serial dilution)
+- Positive Control: E1-E3
+- Negative Control: E4-E6
+- Blank Wells: E7-E8
+
+REAGENT INFORMATION:
+- Primary Antibody: [Catalog #] Lot: [####] Dilution: [1:1000]
+- Secondary Antibody: [Catalog #] Lot: [####] Dilution: [1:5000]
+- Substrate: [Type] Lot: [####]
+- Buffer: [Type] pH: [7.4]
+
+PROCEDURE NOTES:
+1. Plate coating: Overnight at 4°C
+2. Blocking: 1hr at RT with 5% BSA
+3. Primary incubation: 2hr at RT
+4. Secondary incubation: 1hr at RT
+5. Development: 15min in dark
+
+OBSERVATIONS:
+- [Note any deviations from protocol]
+- [Record any unusual observations]
+
+RESULTS:
+- Positive controls performed as expected: [Y/N]
+- Negative controls within acceptable range: [Y/N]
+- Standard curve R²: [value]
+- Sample results: [attach data file]
+
+NEXT STEPS:
+- [Plan for follow-up experiments]
+- [Any protocol modifications needed]
+</pre>
+                        </div>
+                    </div>
+
+                    <!-- Cell Culture Example -->
+                    <div class="example-card">
+                        <div class="example-header" onclick="toggleExample('culture-example')">
+                            <h3>Cell Culture Viability Assay</h3>
+                            <span class="expand-icon">+</span>
+                        </div>
+                        <div class="example-content" id="culture-example">
+                            <div class="example-actions">
+                                <button class="btn btn-small" onclick="copyExample('culture-content')">Copy Text</button>
+                                <a href="downloads/lab-note-culture.txt" download class="btn btn-small">Download</a>
+                            </div>
+                            <pre class="example-text" id="culture-content">CELL VIABILITY ASSAY LOG
+========================
+
+Date: [YYYY-MM-DD]
+Operator: [Name]
+Cell Line: [Name/Passage #]
+Plate Type: 96-well, tissue culture treated
+
+EXPERIMENTAL DESIGN:
+- Treatment Groups: Compounds A, B, C
+- Concentrations: 10μM, 1μM, 0.1μM, 0.01μM
+- Controls: Vehicle (DMSO), Untreated
+- Replicates: n=6 per condition
+- Total Wells Used: 72
+
+PLATE MAP (96-well):
+Row A-C: Compound A (triplicate concentrations)
+Row D-F: Compound B (triplicate concentrations)  
+Row G-H: Compound C, Controls, Blanks
+
+CELL SEEDING:
+- Density: 5,000 cells/well
+- Volume: 100μL/well
+- Media: DMEM + 10% FBS
+- Seeding Date: [YYYY-MM-DD]
+
+TREATMENT CONDITIONS:
+- Treatment Start: 24hr post-seeding
+- Treatment Duration: 48hr
+- Final DMSO Concentration: <0.1%
+
+ASSAY PROCEDURE:
+- MTT addition: 20μL/well (5mg/mL)
+- Incubation: 4hr at 37°C, 5% CO₂
+- Solubilization: 100μL DMSO
+- Reading: 570nm absorbance
+
+QUALITY CONTROLS:
+- Untreated Control Viability: [%]
+- Vehicle Control Viability: [%]
+- Positive Control (if used): [result]
+
+RESULTS SUMMARY:
+- IC₅₀ Values: [Compound A: X μM, Compound B: Y μM, Compound C: Z μM]
+- Statistical Analysis: [Method used]
+- Data File: [filename.xlsx]
+</pre>
+                        </div>
+                    </div>
+
+                    <!-- qPCR Example -->
+                    <div class="example-card">
+                        <div class="example-header" onclick="toggleExample('qpcr-example')">
+                            <h3>qPCR Experiment Log</h3>
+                            <span class="expand-icon">+</span>
+                        </div>
+                        <div class="example-content" id="qpcr-example">
+                            <div class="example-actions">
+                                <button class="btn btn-small" onclick="copyExample('qpcr-content')">Copy Text</button>
+                                <a href="downloads/lab-note-qpcr.txt" download class="btn btn-small">Download</a>
+                            </div>
+                            <pre class="example-text" id="qpcr-content">qPCR EXPERIMENT LOG
+===================
+
+Date: [YYYY-MM-DD]
+Operator: [Name]
+Instrument: [Model]
+Protocol: [Name v1.0]
+
+SAMPLE INFORMATION:
+- Sample Type: [cDNA/gDNA/RNA]
+- Extraction Date: [YYYY-MM-DD]
+- Storage: -80°C
+- Sample IDs: [S1, S2, S3...]
+
+PRIMER INFORMATION:
+Target Gene 1: [Gene Name]
+- Forward: [Sequence] Tm: [°C]
+- Reverse: [Sequence] Tm: [°C]
+- Product Size: [bp]
+
+Reference Gene: [Gene Name]
+- Forward: [Sequence] Tm: [°C]
+- Reverse: [Sequence] Tm: [°C]
+- Product Size: [bp]
+
+REACTION SETUP (per well):
+- Master Mix: [Type] 10μL
+- Primer Mix (F+R): 1μL each
+- Template: 1μL
+- Water: 7μL
+- Total Volume: 20μL
+
+PLATE LAYOUT:
+- Samples: A1-H6 (target gene)
+- Samples: A7-H12 (reference gene)
+- No Template Controls: G7, H7, G12, H12
+- Standards: (if applicable)
+
+CYCLING CONDITIONS:
+- Initial Denaturation: 95°C, 10min
+- Cycling: 40 cycles
+  - Denaturation: 95°C, 15sec
+  - Annealing: [°C], 30sec
+  - Extension: 72°C, 30sec
+- Melt Curve: 65-95°C
+
+QUALITY CONTROLS:
+- NTC Ct Values: [Should be >35 or undetermined]
+- Reference Gene Stability: [acceptable range]
+- Amplification Efficiency: [90-110%]
+- R² Value: [>0.99]
+
+RESULTS:
+- Average Ct Values: [table/file reference]
+- ΔΔCt Analysis: [method used]
+- Fold Change: [results summary]
+- Statistical Analysis: [method, p-values]
+
+DATA FILES:
+- Raw Data: [filename.eds/.xml]
+- Analysis: [filename.xlsx]
+- Plots: [filename.pdf]
+</pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Printable Checklist -->
+            <section class="checklist-section">
+                <div class="checklist-card">
+                    <div class="checklist-header">
+                        <h2>Plate Mapping Checklist</h2>
+                        <div class="checklist-actions">
+                            <button class="btn btn-small" onclick="window.print()">Print Checklist</button>
+                            <a href="downloads/plate-mapping-checklist.pdf" download class="btn btn-small">Download PDF</a>
+                        </div>
+                    </div>
+                    
+                    <div class="printable-checklist" id="printable-checklist">
+                        <h3>Pre-Experiment Planning</h3>
+                        <div class="check-group">
+                            <label><input type="checkbox"> Template format selected (CSV/XLSX/SVG/PDF)</label>
+                            <label><input type="checkbox"> Plate type confirmed (96/48/24/12/6-well)</label>
+                            <label><input type="checkbox"> Sample size calculated</label>
+                            <label><input type="checkbox"> Control types identified</label>
+                            <label><input type="checkbox"> Replicate number determined</label>
+                        </div>
+
+                        <h3>Layout Design</h3>
+                        <div class="check-group">
+                            <label><input type="checkbox"> Wells assigned to samples</label>
+                            <label><input type="checkbox"> Positive controls positioned</label>
+                            <label><input type="checkbox"> Negative controls positioned</label>
+                            <label><input type="checkbox"> Blank wells designated</label>
+                            <label><input type="checkbox"> Edge effects considered</label>
+                            <label><input type="checkbox"> Systematic bias minimized</label>
+                        </div>
+
+                        <h3>Documentation</h3>
+                        <div class="check-group">
+                            <label><input type="checkbox"> Plate map labeled with date</label>
+                            <label><input type="checkbox"> Operator name recorded</label>
+                            <label><input type="checkbox"> Protocol version noted</label>
+                            <label><input type="checkbox"> Sample IDs clearly marked</label>
+                            <label><input type="checkbox"> Template saved with version number</label>
+                        </div>
+
+                        <h3>Quality Control</h3>
+                        <div class="check-group">
+                            <label><input type="checkbox"> Control wells verified</label>
+                            <label><input type="checkbox"> Sample randomization checked</label>
+                            <label><input type="checkbox"> Well assignments double-checked</label>
+                            <label><input type="checkbox"> Backup template saved</label>
+                        </div>
+
+                        <h3>Post-Experiment</h3>
+                        <div class="check-group">
+                            <label><input type="checkbox"> Results recorded with template</label>
+                            <label><input type="checkbox"> Control performance evaluated</label>
+                            <label><input type="checkbox"> Template archived properly</label>
+                            <label><input type="checkbox"> Next experiment planned</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Additional Resources -->
+            <section class="resources-section">
+                <h2>Additional Resources</h2>
+                <div class="resource-cards">
+                    <div class="resource-card">
+                        <h3>Statistical Considerations</h3>
+                        <ul>
+                            <li>Minimum 3 replicates per condition</li>
+                            <li>Power analysis for sample size</li>
+                            <li>Appropriate statistical tests</li>
+                            <li>Multiple comparison corrections</li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Regulatory Guidelines</h3>
+                        <ul>
+                            <li>GLP compliance requirements</li>
+                            <li>FDA guidance documents</li>
+                            <li>ICH guidelines for validation</li>
+                            <li>Data integrity principles</li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Common Pitfalls</h3>
+                        <ul>
+                            <li>Insufficient controls</li>
+                            <li>Edge effect neglect</li>
+                            <li>Poor randomization</li>
+                            <li>Inadequate documentation</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bio Layout</h3>
+                    <p>Professional well-plate mapping templates for laboratory research.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: <a href="mailto:contact@biolayout.com">contact@biolayout.com</a></p>
+                </div>
+                <div class="footer-section">
+                    <p>&copy; 2024 Bio Layout. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+        
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Bio Layout",
+            "email": "contact@biolayout.com",
+            "url": "https://biolayout.com",
+            "description": "Professional well-plate mapping templates for laboratory research"
+        }
+        </script>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

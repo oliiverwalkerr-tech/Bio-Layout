@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Bio Layout</title>
+    <meta name="description" content="Contact Bio Layout for support with well-plate mapping templates, questions about file formats, or assistance with laboratory documentation.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="index.html" class="logo">Bio Layout</a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="templates.html" class="nav-link">Templates</a></li>
+                    <li><a href="formats.html" class="nav-link">Formats</a></li>
+                    <li><a href="lab-notes.html" class="nav-link">Lab Notes</a></li>
+                    <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="page-header">
+                <h1>Contact Us</h1>
+                <p class="page-subtitle">Get support for your laboratory template needs</p>
+            </div>
+
+            <!-- Contact Information -->
+            <section class="contact-info-section">
+                <div class="contact-card">
+                    <div class="contact-main">
+                        <h2>Get in Touch</h2>
+                        <p>We're here to help with your well-plate mapping template needs. Whether you have questions about file formats, need custom templates, or require assistance with laboratory documentation, we're ready to assist.</p>
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <a href="mailto:contact@biolayout.com" class="contact-link">contact@biolayout.com</a>
+                                <p>Response time: Within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Form -->
+            <section class="contact-form-section">
+                <div class="form-card">
+                    <h2>Send us a Message</h2>
+                    <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name *</label>
+                                <input type="text" id="name" name="name" required class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required class="form-input">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required class="form-select">
+                                <option value="">Please select a topic</option>
+                                <option value="Template Request">Custom Template Request</option>
+                                <option value="Technical Support">Technical Support</option>
+                                <option value="File Format Question">File Format Question</option>
+                                <option value="General Inquiry">General Inquiry</option>
+                                <option value="Bug Report">Bug Report</option>
+                                <option value="Feature Request">Feature Request</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required class="form-textarea" placeholder="Please describe your question or request in detail..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                    </form>
+                    
+                    <p class="form-fallback">
+                        <em>Having trouble with the form? Email us directly at <a href="mailto:contact@biolayout.com">contact@biolayout.com</a></em>
+                    </p>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="faq-section">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ('faq1')">
+                            <h3>What file formats are available for templates?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq1">
+                            <p>We provide templates in four formats:</p>
+                            <ul>
+                                <li><strong>CSV:</strong> Universal text format, compatible with all spreadsheet software and programming languages</li>
+                                <li><strong>XLSX:</strong> Native Excel format with formatting and formula support</li>
+                                <li><strong>SVG:</strong> Scalable vector graphics for presentations and high-quality printing</li>
+                                <li><strong>PDF:</strong> Print-ready format for laboratory use and documentation</li>
+                            </ul>
+                            <p>Each format serves different needs, and you can download any combination based on your workflow requirements.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ('faq2')">
+                            <h3>Can I request custom plate sizes or layouts?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq2">
+                            <p>Yes! We offer several options for custom templates:</p>
+                            <ul>
+                                <li><strong>Custom CSV Generator:</strong> Available on the Templates page for any size plate</li>
+                                <li><strong>Special Layouts:</strong> Contact us for unique well arrangements or specialized formats</li>
+                                <li><strong>Branded Templates:</strong> We can create templates with your institution's branding</li>
+                                <li><strong>Bulk Orders:</strong> Multiple template variations for large research groups</li>
+                            </ul>
+                            <p>Email us your specifications and we'll provide a custom solution within 2-3 business days.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ('faq3')">
+                            <h3>Are the templates compatible with laboratory information systems (LIS)?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer" id="faq3">
+                            <p>Our templates are designed for maximum compatibility:</p>
+                            <ul>
+                                <li><strong>CSV Format:</strong> Universal import/export standard for most LIS platforms</li>
+                                <li><strong>Standard Naming:</strong> We use conventional A1-H12 well naming systems</li>
+                                <li><strong>Clean Structure:</strong> No hidden characters or proprietary formatting</li>
+                                <li><strong>Tested Compatibility:</strong> Works with popular systems like LabWare, Thermo SampleManager, and custom databases</li>
+                            </ul>
+                            <p>If you need specific formatting for your LIS, contact us with your system requirements and we'll create a compatible template.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Support Hours -->
+            <section class="support-hours-section">
+                <div class="support-card">
+                    <h2>Support Information</h2>
+                    <div class="support-grid">
+                        <div class="support-item">
+                            <h3>Response Time</h3>
+                            <p>Email inquiries: Within 24 hours<br>
+                            Complex requests: 2-3 business days</p>
+                        </div>
+                        <div class="support-item">
+                            <h3>Available Services</h3>
+                            <ul>
+                                <li>Template customization</li>
+                                <li>Format conversion</li>
+                                <li>Integration assistance</li>
+                                <li>Best practices consultation</li>
+                            </ul>
+                        </div>
+                        <div class="support-item">
+                            <h3>Resources</h3>
+                            <p>Check our <a href="formats.html">Formats page</a> for detailed usage instructions and <a href="lab-notes.html">Lab Notes</a> for best practices before contacting us.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bio Layout</h3>
+                    <p>Professional well-plate mapping templates for laboratory research.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: <a href="mailto:contact@biolayout.com">contact@biolayout.com</a></p>
+                </div>
+                <div class="footer-section">
+                    <p>&copy; 2024 Bio Layout. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+        
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Bio Layout",
+            "email": "contact@biolayout.com",
+            "url": "https://biolayout.com",
+            "description": "Professional well-plate mapping templates for laboratory research"
+        }
+        </script>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
